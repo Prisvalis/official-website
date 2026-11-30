@@ -573,7 +573,7 @@ tbody th {
 
 /* 追悼日：整頁灰階，並關閉進場動畫與首頁的微光。
  * filter 會讓元素變成 position: fixed 子孫的 containing block；本站的頁首用的是
- * sticky，不受影響。日後若新增 fixed 元素，要改成對個別區塊套用。 */
+ * sticky，不受影響。聖誕裝飾是 fixed（components/Christmas.astro），追悼日由該元件隱藏。 */
 :root[data-mourning] body {
 	filter: grayscale(1);
 }
