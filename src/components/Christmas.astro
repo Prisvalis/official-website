@@ -1,9 +1,10 @@
 ---
-// 視窗右下角的聖誕樹，加上全視窗的雪。position: fixed，跟著視窗而不是頁面底部。
+// 視窗右下角的聖誕樹與雪人，底部一層積雪，再加上全視窗的落雪。
+// position: fixed，跟著視窗而不是頁面底部。
 // 開關在 src/lib/christmas.ts。關閉時這段不進 HTML。
 //
-// 樹的綠色只存在這個季節插圖裡，不是全站 token，也不進 brand-spec。
-// 星星與部分裝飾用品牌強調色。純裝飾：不進無障礙樹，也不攔截點擊。
+// 樹和雪人是季節照片（public/christmas），不是全站素材，也不進 brand-spec。
+// 純裝飾：不進無障礙樹，也不攔截點擊。
 // 追悼日隱藏。body 的灰階濾鏡會把 fixed 子孫的定位改成跟著頁面，
 // 而且當天不該疊節日裝飾。
 import { christmasEnabled } from "../lib/christmas";
@@ -37,115 +38,85 @@ const flakes = on
 					/>
 				))}
 			</div>
-			<svg class="tree" viewBox="0 0 160 200" width="128" height="160">
-				<g class="sway">
-					<path
-						class="star"
-						d="M80 4l4.7 12.2 12.8.4-10 8.1 3.6 12.3L80 29.6 68.9 37l3.6-12.3-10-8.1 12.8-.4z"
-					/>
-					<polygon class="leaf deep" points="80,96 152,176 8,176" />
-					<polygon class="leaf" points="80,66 134,132 26,132" />
-					<polygon class="leaf" points="80,40 114,90 46,90" />
-					<line class="cap" x1="46" y1="90" x2="114" y2="90" />
-					<line class="cap" x1="26" y1="132" x2="134" y2="132" />
-					<rect class="trunk" x="71" y="176" width="18" height="18" rx="2" />
-					<circle class="bulb" cx="80" cy="74" r="3.5" />
-					<circle class="bulb paper" cx="64" cy="112" r="3.5" />
-					<circle class="bulb" cx="98" cy="118" r="3.2" />
-					<circle class="bulb paper" cx="52" cy="150" r="3.5" />
-					<circle class="bulb" cx="84" cy="156" r="3.5" />
-					<circle class="bulb paper" cx="112" cy="146" r="3.2" />
-				</g>
+			<svg class="drift" viewBox="0 0 1200 100" preserveAspectRatio="none">
+				<path
+					class="drift-shade"
+					d="M0 42C90 28 160 58 250 44C340 30 410 16 510 32C610 48 680 24 790 36C900 50 970 20 1070 32C1130 40 1170 22 1200 28V100H0Z"
+				/>
+				<path
+					class="drift-snow"
+					d="M0 56C100 40 170 70 270 56C360 42 430 30 530 46C630 62 700 40 810 50C920 62 990 36 1080 48C1140 56 1175 38 1200 44V100H0Z"
+				/>
 			</svg>
+			<div class="scene">
+				<img class="snowman" src="/christmas/snowman.webp" alt="" width="320" height="373" />
+				<img class="tree" src="/christmas/tree.webp" alt="" width="420" height="753" />
+			</div>
 		</div>
 	)
 }
 
 <style>
-	.christmas {
-		--tree: #1b6b42;
-		--tree-deep: #124a2e;
-		--cap: #f7f5f1;
-		--trunk: #3f2c22;
-	}
-	:root[data-theme="dark"] .christmas {
-		--tree: #3aaa70;
-		--tree-deep: #1d7a4c;
-		--trunk: #6b4a38;
-	}
-
 	.snow,
-	.tree {
+	.drift,
+	.scene {
 		position: fixed;
 		pointer-events: none;
 	}
 	.snow {
 		inset: 0;
-		z-index: 40;
+		z-index: 42;
 		overflow: hidden;
 	}
-	.tree {
-		z-index: 41;
-		right: 12px;
-		bottom: 8px;
-		width: 96px;
-		height: auto;
-		filter: drop-shadow(0 8px 12px rgb(27 30 35 / 0.18));
+	.drift {
+		left: 0;
+		right: 0;
+		bottom: 0;
+		z-index: 40;
+		width: 100%;
+		height: 52px;
 	}
-	:root[data-theme="dark"] .tree {
-		filter: drop-shadow(0 8px 16px rgb(0 0 0 / 0.45));
+	.drift-shade {
+		fill: rgb(27 30 35 / 0.16);
+	}
+	:root[data-theme="dark"] .drift-shade {
+		fill: rgb(0 0 0 / 0.45);
+	}
+	.drift-snow {
+		fill: #fff;
+	}
+	.scene {
+		z-index: 41;
+		right: 8px;
+		bottom: 0;
+		display: flex;
+		align-items: flex-end;
+	}
+	.scene img {
+		display: block;
+		height: auto;
+		filter: drop-shadow(0 10px 14px rgb(27 30 35 / 0.28));
+	}
+	.snowman {
+		width: 92px;
+		margin-right: -8px;
+	}
+	.tree {
+		width: 118px;
 	}
 	@media (min-width: 760px) {
-		.tree {
-			right: 24px;
-			bottom: 12px;
-			width: 128px;
+		.drift {
+			height: 72px;
 		}
-	}
-
-	.sway {
-		transform-box: fill-box;
-		transform-origin: 50% 100%;
-		animation: christmas-sway 6s ease-in-out infinite;
-	}
-	.star {
-		fill: var(--accent);
-	}
-	.leaf {
-		fill: var(--tree);
-	}
-	.leaf.deep {
-		fill: var(--tree-deep);
-	}
-	.cap {
-		stroke: var(--cap);
-		stroke-width: 3;
-		stroke-linecap: square;
-	}
-	.trunk {
-		fill: var(--trunk);
-	}
-	.bulb {
-		fill: var(--accent);
-		animation: christmas-twinkle 2.8s ease-in-out infinite;
-	}
-	.bulb.paper {
-		fill: var(--cap);
-	}
-	.bulb:nth-of-type(2) {
-		animation-delay: -0.7s;
-	}
-	.bulb:nth-of-type(3) {
-		animation-delay: -1.5s;
-	}
-	.bulb:nth-of-type(4) {
-		animation-delay: -0.3s;
-	}
-	.bulb:nth-of-type(5) {
-		animation-delay: -2s;
-	}
-	.bulb:nth-of-type(6) {
-		animation-delay: -1.1s;
+		.scene {
+			right: 16px;
+		}
+		.snowman {
+			width: 132px;
+		}
+		.tree {
+			width: 168px;
+		}
 	}
 
 	.flake {
@@ -171,24 +142,6 @@ const flakes = on
 		}
 		to {
 			transform: translate3d(var(--drift), 108vh, 0);
-		}
-	}
-	@keyframes christmas-sway {
-		from,
-		to {
-			transform: rotate(-1.1deg);
-		}
-		50% {
-			transform: rotate(1.1deg);
-		}
-	}
-	@keyframes christmas-twinkle {
-		from,
-		to {
-			opacity: 1;
-		}
-		50% {
-			opacity: 0.35;
 		}
 	}
 
