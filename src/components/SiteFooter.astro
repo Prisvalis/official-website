@@ -4,6 +4,7 @@
 //
 import { COMPANY, SOCIAL, type Locale } from "../consts";
 import { t } from "../i18n/ui";
+import Christmas from "./Christmas.astro";
 
 interface Props {
 	locale: Locale;
@@ -58,6 +59,7 @@ const external = t(locale, "link.external");
 		<p class="copy">© {year} {COMPANY.nameEn} · {t(locale, "rights")}</p>
 	</div>
 </footer>
+<Christmas />
 
 <style>
 	.site-footer {
