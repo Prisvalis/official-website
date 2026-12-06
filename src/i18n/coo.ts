@@ -66,7 +66,7 @@ export const FEATURE_LABELS_EN: Record<string, string> = {
 	quotes: "Quotes",
 	orders: "Orders",
 	inventory: "Inventory",
-	purchases: "Purchase vouchers",
+	purchases: "Purchase invoices",
 	payments: "Online payments (ECPay)",
 	einvoice: "E-invoices",
 	tax_report: "VAT filing (Form 401)",
@@ -92,7 +92,7 @@ const zhHant = {
 	},
 	navAria: "主選單導覽列",
 	skip: "跳至主要內容區塊",
-	start: "立即申辦使用",
+	start: "登入測試站",
 	backToSite: "返回算力有限公司官網首頁",
 	footer: {
 		blurb: "一人公司營運管理平台，從報價到報稅都在同一個地方",
@@ -101,29 +101,29 @@ const zhHant = {
 		featuresAll: "產品功能總覽",
 		pricingAll: "方案與資費說明",
 		security: "資訊安全與稽核機制說明",
-		signin: "會員身分驗證登入／註冊系統",
-		note: "本系統目前為測試站運作中，功能與資費仍可能調整。",
+		signin: "登入測試站",
+		note: "本系統目前為測試站運作中，功能與資費仍可能調整。帳號由本公司開通，無公開自助註冊。",
 	},
 	meta: {
 		home: {
 			title: "",
-			description: "Company of One 一人公司營運管理平台：報價、訂單、進銷存、電子發票與營業稅申報，一個人即可完成。客戶線上確認報價，決定寫入環環相扣之稽核鏈，任何事後修改都會留下痕跡。本系統目前為測試站。",
+			description: "Company of One 一人公司營運管理平台：報價、訂單、進銷存、電子發票與營業稅申報，一個人即可完成。金額以新台幣整數元計價；客戶線上確認報價，決定寫入環環相扣之稽核鏈。本系統目前為測試站，帳號由本公司開通。",
 		},
 		features: {
 			title: "產品功能介紹",
-			description: "Company of One 產品功能完整說明：報價與訂單、現金流與應收帳款、進銷存、電子發票、401 申報、會計師協作，以及會留下竄改痕跡之稽核紀錄機制。",
+			description: "Company of One 產品功能完整說明：側欄分組導覽、報價與訂單、現金流與應收帳款、進銷存、進項多品項、電子發票、401 申報、會計師協作，以及會留下竄改痕跡之稽核紀錄機制。",
 		},
 		pricing: {
 			title: "方案資費說明",
-			description: "Company of One 方案與額度說明：免費、標準、專業三種方案，額度與功能範圍一目了然。計費機制尚未上線，敬請留意。",
+			description: "Company of One 方案與額度說明：免費、標準、專業三種方案，額度與功能範圍一目了然。計費機制尚未上線；帳號由本公司開通，敬請留意。",
 		},
 	},
 	home: {
 		h1: "一個人的公司，也要有|一間公司|該有的後台",
-		lead: "報價、訂單、進銷存、電子發票、營業稅申報，全部在同一個地方完成。不需要三套系統與一堆 Excel，也不需要為了記一筆帳而先學會會計。",
-		ctaFree: "免費註冊",
+		lead: "報價、訂單、進銷存、電子發票、營業稅申報，全部在同一個地方完成。側欄依訂單、商品、財務、往來與系統分組；金額以新台幣整數元計算與顯示。不需要三套系統與一堆 Excel，也不需要為了記一筆帳而先學會會計。",
+		ctaFree: "登入測試站",
 		ctaFeatures: "產品功能完整介紹",
-		heroShotAlt: "Company of One 的營運總覽畫面：本月開立發票、未收款總額、逾期未收、待跟進報價、負庫存商品與 401 申報倒數。",
+		heroShotAlt: "Company of One 的營運總覽畫面：本月開立發票、未收款總額、逾期未收、待跟進報價、負庫存商品與 401 申報倒數，金額皆為新台幣整數元。",
 		whyTitle: "本系統開發緣起說明",
 		whyBody: "一人公司最常見的困境，是收不到錢，以及被行政瑣事佔去本來應該用來接案的時間。報價寄出去沒有人追蹤、貨出了不知道客戶還欠多少、申報期限到了才開始翻找單據，這些光靠「認真一點」是解決不了的，需要由系統替您記得。",
 		quote: {
@@ -155,30 +155,30 @@ const zhHant = {
 			rows: [
 				{
 					label: "品牌識別設計 × 1",
-					value: "120,000.00",
+					value: "120,000",
 				},
 				{
 					label: "名片設計 × 2",
-					value: "16,000.00",
+					value: "16,000",
 				},
 				{
 					label: "營業稅",
-					value: "6,800.00",
+					value: "6,800",
 				},
 			],
 			totalLabel: "合計",
-			totalValue: "142,800.00",
+			totalValue: "142,800",
 			accept: "接受這份報價",
 			decline: "婉拒",
 			mockNote: "您的回覆會連同時間與來源 IP 一併記錄，作為雙方的憑據。",
 		},
 		cash: {
 			title: "現金流管理作業",
-			body: "未收餘額 = 訂單金額 − 已收款，每次都由單據即時算出，不存快取欄位。「帳上顯示已收款、實際沒收到」這種事不會發生。",
+			body: "未收餘額 = 訂單金額 − 已收款，每次都由單據即時算出，不存快取欄位。「帳上顯示已收款、實際沒收到」這種事不會發生。金額以新台幣整數元顯示。",
 			ticks: [
 				"按客戶彙總，30/60/90 天帳齡分桶，一眼看出該先催誰",
 				"可展開看每一張單的已收與未收",
-				"外幣訂單以開單當時的匯率換算台幣後才加總",
+				"金額一律以新台幣整數元加總與顯示",
 				"月結對帳單可直接列印寄給客戶，含期初與期末餘額",
 			],
 			mockAria: "示意圖：應收帳款帳齡表，宏遠設計的未收款分布在 1 到 30 天與 31 到 60 天，晴天工作室有 126,000 元落在 90 天以上，合計未收 195,750 元",
@@ -187,57 +187,57 @@ const zhHant = {
 			rows: [
 				{
 					label: "宏遠設計 · 1–30 天",
-					value: "54,000.00",
+					value: "54,000",
 					warn: false,
 				},
 				{
 					label: "宏遠設計 · 31–60 天",
-					value: "15,750.00",
+					value: "15,750",
 					warn: false,
 				},
 				{
 					label: "晴天工作室 · 90+ 天",
-					value: "126,000.00",
+					value: "126,000",
 					warn: true,
 				},
 			],
 			totalLabel: "合計未收",
-			totalValue: "195,750.00",
+			totalValue: "195,750",
 		},
 		tax: {
 			title: "稅務申報作業",
 			bodyA: "401 的銷項與進項由發票與憑證即時彙總，",
 			bodyStrong: "不另行建立報表資料表",
-			bodyB: "，所以不會有「報表與單據對不起來」的問題。",
+			bodyB: "，所以不會有「報表與單據對不起來」的問題。彙總數字以新台幣整數元呈現。",
 			ticks: [
 				"應稅、零稅率、免稅依明細的稅別快照分開計算",
 				"銷貨折讓在開立當期扣減銷項，不必回頭改上一期",
 				"可匯出 401 申報用的 CSV，數字直接對得上",
 				"營運總覽顯示下一次申報的截止日與剩餘天數",
 			],
-			mockAria: "示意圖：營業稅 401 彙總，應稅銷售額 10,000 元、零稅率 5,000 元、銷項稅額 500 元、進項稅額 200 元、本期應納稅額 300 元",
-			mockTitle: "營業稅申報（401）",
-			mockPeriod: "2026 第 4 期",
+			mockAria: "Company of One 營業稅申報畫面：應稅銷售額 10,000 元、零稅率 5,000 元、銷項稅額 500 元、進項稅額 200 元、本期應納稅額 300 元，皆為整數元",
+			mockTitle: "營業稅申報",
+			mockPeriod: "2026 第 6 期",
 			rows: [
 				{
 					label: "應稅銷售額",
-					value: "10,000.00",
+					value: "10,000",
 				},
 				{
 					label: "零稅率銷售額",
-					value: "5,000.00",
+					value: "5,000",
 				},
 				{
 					label: "銷項稅額",
-					value: "500.00",
+					value: "500",
 				},
 				{
 					label: "進項稅額",
-					value: "200.00",
+					value: "200",
 				},
 			],
 			totalLabel: "本期應納稅額",
-			totalValue: "300.00",
+			totalValue: "300",
 		},
 		trust: {
 			title: "資訊安全與信任機制",
@@ -277,7 +277,15 @@ const zhHant = {
 		},
 		overviewTitle: "產品功能總覽一覽表",
 		overviewLink: "各項功能詳細說明專區",
+		workspaceShotAlt: "Company of One 工作區：左側側欄依總覽、訂單管理、商品管理、財務管理、往來管理與系統分組，右側為營運總覽整數元金額卡片。",
+		productsShotAlt: "商品項目管理畫面：商品與服務清單，未稅單價以新台幣整數元顯示。",
+		purchasesShotAlt: "進項發票管理畫面：可登打多筆品項，未稅金額與稅額皆為新台幣整數元。",
+		loginShotAlt: "測試站登入畫面：僅有 Email、密碼與登入，無公開自助註冊入口。",
 		overview: [
+			{
+				title: "分組側欄導覽",
+				body: "工作區側欄依總覽、訂單管理、商品管理、財務管理、往來管理與系統分組，項目名稱與頁面標題一致。",
+			},
 			{
 				title: "交易對象與商品管理",
 				body: "客戶與供應商合一管理，輸入統編可自動帶入公司抬頭與地址。",
@@ -291,20 +299,28 @@ const zhHant = {
 				body: "庫存由流水帳即時加總，不存快取數量。允許負庫存但會標紅提醒。",
 			},
 			{
+				title: "進項發票多品項",
+				body: "進項發票可登打多筆品項；未稅與稅額以新台幣整數元計算，稅額就品項未稅合計後四捨五入至元。",
+			},
+			{
 				title: "金流與電子發票作業",
 				body: "串接綠界收款與電子發票，收款回拋會二次核對金額才更新狀態。",
 			},
 			{
 				title: "營業稅申報作業",
-				body: "401 銷項進項即時彙總，含銷貨折讓，可匯出 CSV。",
+				body: "401 銷項進項即時彙總，含銷貨折讓，可匯出 CSV；數字以整數元呈現。",
+			},
+			{
+				title: "新台幣整數元計價",
+				body: "系統以新台幣計價；未稅、稅額與畫面顯示皆採整數元，不導入多幣別。",
 			},
 			{
 				title: "會計師協作機制",
 				body: "用邀請把會計師加進來，不必把密碼給對方。權限分擁有者、會計師、唯讀。",
 			},
 			{
-				title: "多幣別處理",
-				body: "外幣單據存匯率快照，日後匯率變動不影響已開立的單據。發票仍以台幣開立。",
+				title: "管理後台租戶帳號",
+				body: "無公開自助註冊。公司與帳號由平台管理後台以租戶為入口建立與管理。",
 			},
 			{
 				title: "郵件服務設定",
@@ -318,14 +334,15 @@ const zhHant = {
 		status: {
 			title: "系統目前現況說明",
 			head: "【重要公告】本產品目前仍在開發中",
-			bodyA: "目前運作於測試站，功能皆已實作，並有數百項自動化測試在 SQLite 與 PostgreSQL 上各跑一次。但有幾項尚未以真實帳號實測：綠界金流與電子發票的串接依公開文件實作但未經沙盒驗證、寄信服務未經真實服務商驗證、折讓尚未對外傳送給財政部、稽核鏈的外部見證端點尚未接上。計費機制也還沒啟用，而且目前",
+			bodyA: "目前運作於測試站，功能皆已實作，並有數百項自動化測試在 SQLite 與 PostgreSQL 上各跑一次。測試站不開放公開自助註冊，帳號與公司由本公司於管理後台開通。但有幾項尚未以真實帳號實測：綠界金流與電子發票的串接依公開文件實作但未經沙盒驗證、寄信服務未經真實服務商驗證、折讓尚未對外傳送給財政部、稽核鏈的外部見證端點尚未接上。計費機制也還沒啟用，而且目前",
 			bodyStrong: "沒有監測與告警機制",
 			bodyB: "，測試站曾發生過數天的停機。",
-			bodyC: "將上述事項公告於此，是因為您有權利在投入之前事先知道。",
+			bodyC: "將上述事項公告於此，是因為您有權利在投入之前事先知道。若需試用，請先聯絡本公司。",
 		},
-		finalTitle: "先用免費方案開出第一張報價單",
-		finalBody: "不需要信用卡，計費機制也尚未上線。各方案的差別僅在額度與功能範圍，請安心申辦。",
+		finalTitle: "需要試用，請先聯絡本公司",
+		finalBody: "測試站無公開自助註冊；帳號由本公司開通。計費機制尚未上線，各方案的差別僅在額度與功能範圍。已有帳號者可直接登入測試站。",
 		finalCompare: "各方案比較一覽",
+		finalContact: "線上洽詢申請試用",
 	},
 	features: {
 		h1: "一間公司|會用到的功能",
@@ -371,7 +388,7 @@ const zhHant = {
 				items: [
 					{
 						title: "營運總覽儀表板",
-						body: "登入後看到的第一個畫面：本月開立發票金額、未收款總額、逾期未收、待跟進報價、負庫存商品、下次申報倒數。",
+						body: "登入後看到的第一個畫面：本月開立發票金額、未收款總額、逾期未收、待跟進報價、負庫存商品、下次申報倒數。金額以新台幣整數元顯示。",
 					},
 					{
 						title: "應收帳款帳齡分析",
@@ -401,8 +418,8 @@ const zhHant = {
 						body: "庫存不足時允許負庫存並在畫面標紅。現實中貨可能已經出去了，擋住只會讓帳與實際脫節。",
 					},
 					{
-						title: "進項憑證登錄作業",
-						body: "登打進貨發票，可順帶入庫，並自動計入 401 的進項稅額。",
+						title: "進項發票登錄作業",
+						body: "登打進項發票，可一次填入多筆品項（品名與未稅金額），可順帶入庫，並自動計入 401 的進項稅額。未稅與稅額皆為新台幣整數元。",
 					},
 				],
 			},
@@ -417,7 +434,7 @@ const zhHant = {
 					},
 					{
 						title: "電子發票開立作業",
-						body: "從訂單開立發票，支援載具與愛心碼。發票一律以台幣開立（法規要求），外幣訂單用開單當時的匯率換算。",
+						body: "從訂單開立發票，支援載具與愛心碼。發票以新台幣開立，金額以整數元處理。",
 					},
 					{
 						title: "作廢與折讓作業",
@@ -508,12 +525,20 @@ const zhHant = {
 				intro: "",
 				items: [
 					{
+						title: "分組側欄導覽",
+						body: "側欄依總覽、訂單管理、商品管理、財務管理、往來管理與系統分組；各項標籤與頁面標題一致，財務群組含綠界設定、進項／銷項發票、應收帳款與營業稅申報。",
+					},
+					{
 						title: "統一編號自動帶入",
 						body: "建立客戶時輸入統一編號，自動帶入公司抬頭與地址，減少發票開錯抬頭的機會。查不到也不會擋住您建檔。",
 					},
 					{
-						title: "多幣別處理",
-						body: "外幣單據存下開單當時的匯率快照，日後匯率變動不影響已開立的單據。報表與申報一律換算台幣後彙總。",
+						title: "新台幣整數元計價",
+						body: "系統以新台幣計價；未稅、稅額與畫面顯示皆為整數元（四捨五入至元）。不導入多幣別。",
+					},
+					{
+						title: "管理後台租戶帳號",
+						body: "無公開自助註冊。平台管理員在「公司（租戶）」下建立公司與所屬帳號、指派角色與職稱；既有登入與邀請接受流程仍保留。",
 					},
 					{
 						title: "郵件服務設定引導",
@@ -527,9 +552,9 @@ const zhHant = {
 			},
 		],
 		ctaTitle: "各方案包含功能查詢",
-		ctaBody: "三個方案的差別僅在額度與功能範圍，計費機制目前尚未上線，敬請留意。",
+		ctaBody: "三個方案的差別僅在額度與功能範圍，計費機制目前尚未上線。帳號由本公司開通，敬請留意。",
 		ctaCompare: "各方案比較一覽",
-		ctaStart: "免費註冊",
+		ctaStart: "登入測試站",
 	},
 	pricing: {
 		h1: "依照公司|發展階段|選擇方案，不必|一開始|就全部購足",
@@ -539,9 +564,9 @@ const zhHant = {
 		leadScope: "功能範圍",
 		leadB: "，不影響資料的所有權。額度限制只作用在「新增」，既有資料一律看得到。",
 		noteHead: "【重要公告】計費機制尚未上線，目前所有方案一律免費",
-		noteA: "新註冊的公司會直接拿到功能最完整的",
+		noteA: "經本公司開通的公司，目前會直接拿到功能最完整的",
 		noteStrong: "專業方案",
-		noteB: "。下方列出的是各方案之實際結構與額度（與系統中之設定完全一致），價格將於開始收費前另行公告，敬請留意。",
+		noteB: "。測試站無公開自助註冊。下方列出的是各方案之實際結構與額度（與系統中之設定完全一致），價格將於開始收費前另行公告，敬請留意。",
 		featuredTag: "★功能與額度最佳平衡★",
 		perMonth: " / 月",
 		noPrice: "尚未定價",
@@ -560,8 +585,8 @@ const zhHant = {
 		faqTitle: "常見問題Q&A專區",
 		faqs: [
 			{
-				q: "現在註冊需要付費嗎？",
-				a: "不需要。計費機制尚未上線，目前所有新註冊的公司都會拿到功能最完整的專業方案。開始收費之前將先行公告，不會直接從您的帳戶扣款，請安心使用。",
+				q: "現在可以自己註冊嗎？",
+				a: "不可以。測試站已關閉公開自助註冊；公司與帳號由本公司於管理後台開通。若需試用，請先聯絡本公司。計費機制尚未上線，開通後目前會拿到功能最完整的專業方案；開始收費之前將先行公告。",
 			},
 			{
 				q: "超過額度時會發生什麼情形？",
@@ -580,12 +605,12 @@ const zhHant = {
 				a: "電子發票牽涉綠界的商店設定與財政部的字軌配號，不是單純的功能開關。等您真的要開發票時，代表生意已經開始了，那時再升級也不遲。",
 			},
 			{
-				q: "外幣報價與外幣訂單屬於哪一個方案？",
-				a: "多幣別本身不另外收費，只要方案包含報價單或訂單就能使用。外幣單據會存下開單當時的匯率，日後匯率變動不影響已開立的單據。",
+				q: "金額如何計價與顯示？",
+				a: "系統以新台幣計價；未稅、稅額與畫面顯示皆為整數元。不導入多幣別。",
 			},
 		],
-		ctaTitle: "不確定要選哪個方案？先從免費方案開始",
-		ctaBody: "計費上線前不必做任何決定。日後調整方案，不會影響您既有的資料，請安心使用。",
+		ctaTitle: "不確定要選哪個方案？先聯絡本公司了解試用",
+		ctaBody: "計費上線前不必做任何決定。日後調整方案，不會影響您既有的資料。已有帳號者可登入測試站。",
 		ctaFeatures: "先行查看產品功能",
 	},
 };
@@ -602,7 +627,7 @@ const en: CooContent = {
 	},
 	navAria: "Main Navigation Menu",
 	skip: "Skip to the main content section",
-	start: "Apply Now",
+	start: "Sign in to the test site",
 	backToSite: "Return to the Prisvalis LTD. Home Page",
 	footer: {
 		blurb: "Operations management for one-person companies, from quotation to tax filing in one place",
@@ -611,29 +636,29 @@ const en: CooContent = {
 		featuresAll: "Product Features Overview",
 		pricingAll: "Plans and Fees Explanation",
 		security: "Information Security and Audit Mechanism Explanation",
-		signin: "Member Identity Verification Login / Registration System",
-		note: "This system is currently operating as a test site; features and fees may still change.",
+		signin: "Sign in to the test site",
+		note: "This system is currently a test site; features and fees may still change. Accounts are provisioned by this Company; there is no public self-registration.",
 	},
 	meta: {
 		home: {
 			title: "",
-			description: "A management platform for one-person companies: quotes, orders, inventory, e-invoices and VAT filing, all doable on your own. Clients accept quotes online, and the decision goes into a chained audit trail where any later change leaves a trace.",
+			description: "A management platform for one-person companies: quotes, orders, inventory, e-invoices and VAT filing, priced in whole TWD yuan. Clients accept quotes online, and the decision goes into a chained audit trail. Currently a test site; accounts are provisioned by this Company.",
 		},
 		features: {
 			title: "Product Features Introduction",
-			description: "Everything Company of One does: quotes and orders, cash flow and receivables, inventory, e-invoices, VAT filing, working with your accountant, and an audit trail that shows when it has been tampered with.",
+			description: "Everything Company of One does: grouped sidebar navigation, quotes and orders, cash flow and receivables, inventory, purchase invoices with line items, e-invoices, VAT filing, working with your accountant, and an audit trail that shows when it has been tampered with.",
 		},
 		pricing: {
 			title: "Plans and Fees Explanation",
-			description: "Company of One plans and quotas: Free, Standard and Pro, with quotas and feature scope laid out plainly. Billing is not live yet.",
+			description: "Company of One plans and quotas: Free, Standard and Pro, with quotas and feature scope laid out plainly. Billing is not live yet; accounts are provisioned by this Company.",
 		},
 	},
 	home: {
 		h1: "A One-Person Company Deserves a Proper Back Office Too",
-		lead: "Quotations, orders, inventory, e-invoicing and VAT filing, all in one place. There is no need for three separate systems and a pile of spreadsheets, and no need to learn accounting just to record one transaction.",
-		ctaFree: "Sign up free",
+		lead: "Quotations, orders, inventory, e-invoicing and VAT filing, all in one place. The sidebar groups orders, products, finance, contacts and system settings; amounts are priced and shown in whole TWD yuan. There is no need for three separate systems and a pile of spreadsheets, and no need to learn accounting just to record one transaction.",
+		ctaFree: "Sign in to the test site",
 		ctaFeatures: "Complete Product Features Introduction",
-		heroShotAlt: "The Company of One operations overview: invoices issued this month, total receivables, overdue receivables, quotes to follow up, items with negative stock and the countdown to the Form 401 filing.",
+		heroShotAlt: "The Company of One operations overview: invoices issued this month, total receivables, overdue receivables, quotes to follow up, items with negative stock and the countdown to the Form 401 filing, all amounts in whole TWD yuan.",
 		whyTitle: "Background to the Development of This System",
 		whyBody: "What usually kills a one-person company is getting paid late or never, and losing the hours meant for billable work to admin. Quotes that go out and are never chased, goods shipped without knowing how much is still owed, a filing deadline that arrives before you start digging through receipts: trying harder does not fix any of them. They need a system that remembers for you.",
 		quote: {
@@ -665,30 +690,30 @@ const en: CooContent = {
 			rows: [
 				{
 					label: "Brand identity design × 1",
-					value: "120,000.00",
+					value: "120,000",
 				},
 				{
 					label: "Business card design × 2",
-					value: "16,000.00",
+					value: "16,000",
 				},
 				{
 					label: "VAT",
-					value: "6,800.00",
+					value: "6,800",
 				},
 			],
 			totalLabel: "Total",
-			totalValue: "142,800.00",
+			totalValue: "142,800",
 			accept: "Accept this quote",
 			decline: "Decline",
 			mockNote: "Your reply is recorded together with its timestamp and source IP, as evidence for both sides.",
 		},
 		cash: {
 			title: "Cash Flow Management Operations",
-			body: "Outstanding balance = order total − payments received, recalculated from the documents every time and never cached. “The books say paid while the money never arrived” cannot happen.",
+			body: "Outstanding balance = order total − payments received, recalculated from the documents every time and never cached. “The books say paid while the money never arrived” cannot happen. Amounts are shown in whole TWD yuan.",
 			ticks: [
 				"Grouped by client into 30/60/90-day ageing buckets, so you can see who to chase first",
 				"Expand any client to see paid and outstanding per document",
-				"Foreign-currency orders are converted to TWD at the rate on the order before totalling",
+				"All amounts are totalled and shown in whole TWD yuan",
 				"Monthly statements print ready to send, with opening and closing balances",
 			],
 			mockAria: "Illustration: an accounts receivable ageing table. Hongyuan Design has outstanding amounts in the 1–30 and 31–60 day buckets, Sunny Studio has 126,000 at over 90 days, and the total outstanding is 195,750.",
@@ -697,57 +722,57 @@ const en: CooContent = {
 			rows: [
 				{
 					label: "Hongyuan Design · 1–30 days",
-					value: "54,000.00",
+					value: "54,000",
 					warn: false,
 				},
 				{
 					label: "Hongyuan Design · 31–60 days",
-					value: "15,750.00",
+					value: "15,750",
 					warn: false,
 				},
 				{
 					label: "Sunny Studio · 90+ days",
-					value: "126,000.00",
+					value: "126,000",
 					warn: true,
 				},
 			],
 			totalLabel: "Total outstanding",
-			totalValue: "195,750.00",
+			totalValue: "195,750",
 		},
 		tax: {
 			title: "Tax Filing Operations",
 			bodyA: "Output and input tax for Form 401 are totalled live from invoices and vouchers, ",
 			bodyStrong: "with no separate reporting tables",
-			bodyB: ", so the report can never disagree with the documents.",
+			bodyB: ", so the report can never disagree with the documents. Figures are shown in whole TWD yuan.",
 			ticks: [
 				"Taxable, zero-rated and exempt are computed separately from the tax-category snapshot on each line",
 				"Sales allowances reduce output tax in the period they are issued; no reopening the previous one",
 				"Export the CSV used for the 401 filing, with figures that reconcile directly",
 				"The dashboard shows the next filing deadline and the days remaining",
 			],
-			mockAria: "Illustration: a VAT Form 401 summary showing taxable sales 10,000, zero-rated sales 5,000, output tax 500, input tax 200 and tax payable this period 300.",
-			mockTitle: "VAT return (Form 401)",
-			mockPeriod: "2026, period 4",
+			mockAria: "Company of One VAT filing screen: taxable sales 10,000, zero-rated 5,000, output tax 500, input tax 200 and tax payable this period 300, all whole yuan.",
+			mockTitle: "VAT filing",
+			mockPeriod: "2026, period 6",
 			rows: [
 				{
 					label: "Taxable sales",
-					value: "10,000.00",
+					value: "10,000",
 				},
 				{
 					label: "Zero-rated sales",
-					value: "5,000.00",
+					value: "5,000",
 				},
 				{
 					label: "Output tax",
-					value: "500.00",
+					value: "500",
 				},
 				{
 					label: "Input tax",
-					value: "200.00",
+					value: "200",
 				},
 			],
 			totalLabel: "Tax payable this period",
-			totalValue: "300.00",
+			totalValue: "300",
 		},
 		trust: {
 			title: "Information Security and Trust Mechanism",
@@ -787,7 +812,15 @@ const en: CooContent = {
 		},
 		overviewTitle: "Product Features Overview Table",
 		overviewLink: "Detailed Explanation Section for Each Feature",
+		workspaceShotAlt: "Company of One workspace: left sidebar grouped into Overview, Orders, Products, Finance, Contacts and System; right side shows the operations overview with whole-yuan amounts.",
+		productsShotAlt: "Product item management: goods and services listed with untaxed unit prices in whole TWD yuan.",
+		purchasesShotAlt: "Purchase invoice management: multiple line items; untaxed amounts and tax in whole TWD yuan.",
+		loginShotAlt: "Test-site login: email, password and sign-in only; no public self-registration.",
 		overview: [
+			{
+				title: "Grouped sidebar navigation",
+				body: "The workspace sidebar groups Overview, Orders, Products, Finance, Contacts and System; labels match each page title.",
+			},
 			{
 				title: "Contacts and products",
 				body: "Clients and suppliers managed together; enter a tax ID and the company name and address fill themselves in.",
@@ -801,20 +834,28 @@ const en: CooContent = {
 				body: "Stock is totalled live from the ledger, never cached. Negative stock is allowed but flagged in red.",
 			},
 			{
+				title: "Purchase invoices with line items",
+				body: "Purchase invoices accept multiple line items; untaxed amounts and tax are whole TWD yuan, with tax rounded from the line-item untaxed total.",
+			},
+			{
 				title: "Payments and e-invoices",
 				body: "ECPay payments and e-invoicing; payment callbacks re-check the amount before the status changes.",
 			},
 			{
 				title: "VAT filing",
-				body: "Form 401 output and input tax totalled live, allowances included, exportable as CSV.",
+				body: "Form 401 output and input tax totalled live, allowances included, exportable as CSV; figures shown in whole yuan.",
+			},
+			{
+				title: "TWD whole-yuan pricing",
+				body: "The system prices in TWD; untaxed amounts, tax and on-screen figures use whole yuan. Multi-currency is not offered.",
 			},
 			{
 				title: "Working with your accountant",
 				body: "Invite your accountant so they never need your password. Roles: owner, accountant, read-only.",
 			},
 			{
-				title: "Multi-currency",
-				body: "Foreign-currency documents store a rate snapshot, so later rate moves never change an issued document. Invoices are still issued in TWD.",
+				title: "Admin tenant accounts",
+				body: "No public self-registration. Companies and accounts are created and managed from the platform admin console, entered via each tenant.",
 			},
 			{
 				title: "Mail service",
@@ -828,14 +869,15 @@ const en: CooContent = {
 		status: {
 			title: "Current System Status Explanation",
 			head: "IMPORTANT NOTICE: This product is still under development",
-			bodyA: "It runs on a staging deployment. Every feature is implemented and covered by several hundred automated tests, run against both SQLite and PostgreSQL. But a few things have not been tried with real accounts: the ECPay payment and e-invoice integrations follow the public documentation but are unverified in the sandbox, the mail service is unverified against a real provider, allowances are not yet transmitted to the tax authority, and the audit chain's external witness endpoint is not connected. Billing is not live either, and there is currently ",
+			bodyA: "It runs on a staging deployment. Every feature is implemented and covered by several hundred automated tests, run against both SQLite and PostgreSQL. The test site does not offer public self-registration; companies and accounts are provisioned by this Company in the admin console. But a few things have not been tried with real accounts: the ECPay payment and e-invoice integrations follow the public documentation but are unverified in the sandbox, the mail service is unverified against a real provider, allowances are not yet transmitted to the tax authority, and the audit chain's external witness endpoint is not connected. Billing is not live either, and there is currently ",
 			bodyStrong: "no monitoring or alerting",
 			bodyB: ", and the staging deployment has been down for days at a time before.",
-			bodyC: "This is announced here because you have the right to know before you invest in it.",
+			bodyC: "This is announced here because you have the right to know before you invest in it. To try the product, please contact this Company first.",
 		},
-		finalTitle: "Issue Your First Quotation on the Free Plan",
-		finalBody: "No credit card is required, and billing is not yet live. The plans differ only in quotas and feature scope. Please apply with confidence.",
+		finalTitle: "To try the product, contact this Company first",
+		finalBody: "There is no public self-registration on the test site; accounts are provisioned by this Company. Billing is not yet live, and the plans differ only in quotas and feature scope. If you already have an account, you can sign in to the test site.",
 		finalCompare: "Plan Comparison Table",
+		finalContact: "Enquire online to request a trial",
 	},
 	features: {
 		h1: "Every Feature a Company Uses",
@@ -881,7 +923,7 @@ const en: CooContent = {
 				items: [
 					{
 						title: "Dashboard",
-						body: "The first screen after signing in: invoiced this month, total outstanding, overdue, quotes to follow up, products with negative stock, and the countdown to the next filing.",
+						body: "The first screen after signing in: invoiced this month, total outstanding, overdue, quotes to follow up, products with negative stock, and the countdown to the next filing. Amounts are shown in whole TWD yuan.",
 					},
 					{
 						title: "Receivables ageing",
@@ -911,8 +953,8 @@ const en: CooContent = {
 						body: "When stock is short, negative quantities are allowed and flagged in red. In reality the goods may already be gone, and blocking only makes the books diverge from the warehouse.",
 					},
 					{
-						title: "Purchase vouchers",
-						body: "Enter a purchase invoice, optionally receive the stock at the same time, and it counts towards input tax on Form 401 automatically.",
+						title: "Purchase invoices",
+						body: "Enter a purchase invoice with multiple line items (name and untaxed amount), optionally receive stock at the same time, and it counts towards input tax on Form 401 automatically. Untaxed amounts and tax are whole TWD yuan.",
 					},
 				],
 			},
@@ -927,7 +969,7 @@ const en: CooContent = {
 					},
 					{
 						title: "E-invoices",
-						body: "Issue an invoice from an order, with carriers and donation codes supported. Invoices are always issued in TWD (as the law requires); foreign-currency orders use the rate stored on the order.",
+						body: "Issue an invoice from an order, with carriers and donation codes supported. Invoices are issued in TWD with whole-yuan amounts.",
 					},
 					{
 						title: "Voids and allowances",
@@ -1018,12 +1060,20 @@ const en: CooContent = {
 				intro: "",
 				items: [
 					{
+						title: "Grouped sidebar navigation",
+						body: "The sidebar groups Overview, Orders, Products, Finance, Contacts and System; labels match page titles. Finance covers ECPay settings, purchase and sales invoices, receivables and VAT filing.",
+					},
+					{
 						title: "Tax ID lookup",
 						body: "Enter a business number when creating a client and the company name and address fill in, so fewer invoices carry the wrong name. Not finding one never blocks you.",
 					},
 					{
-						title: "Multi-currency",
-						body: "Foreign-currency documents store the rate at the time of issue, so later rate moves don't change an issued document. Reports and filings always total in TWD.",
+						title: "TWD whole-yuan pricing",
+						body: "The system prices in TWD; untaxed amounts, tax and on-screen figures are whole yuan (rounded half-up). Multi-currency is not offered.",
+					},
+					{
+						title: "Admin tenant accounts",
+						body: "No public self-registration. Platform administrators create companies and their accounts under each tenant, with roles and titles; existing sign-in and invite-accept flows remain.",
 					},
 					{
 						title: "Mail service",
@@ -1037,9 +1087,9 @@ const en: CooContent = {
 			},
 		],
 		ctaTitle: "Features Included in Each Plan",
-		ctaBody: "The three plans differ only in quotas and feature scope, and billing is not yet live. Please take note.",
+		ctaBody: "The three plans differ only in quotas and feature scope, and billing is not yet live. Accounts are provisioned by this Company.",
 		ctaCompare: "Plan Comparison Table",
-		ctaStart: "Sign up free",
+		ctaStart: "Sign in to the test site",
 	},
 	pricing: {
 		h1: "Choose According to Your Company's Stage, with No Need to Buy Everything at Once",
@@ -1049,9 +1099,9 @@ const en: CooContent = {
 		leadScope: "feature scope",
 		leadB: "; none of it affects who owns your data. Quotas apply only to creating new records, and everything already there stays visible.",
 		noteHead: "IMPORTANT NOTICE: Billing is not yet live, so every plan is currently free of charge",
-		noteA: "Newly registered companies go straight onto the fully featured ",
+		noteA: "Companies provisioned by this Company currently go straight onto the fully featured ",
 		noteStrong: "Pro plan",
-		noteB: ". What's listed below is the real structure and quotas (identical to the settings in the system); prices will be announced before charging begins.",
+		noteB: ". There is no public self-registration on the test site. What's listed below is the real structure and quotas (identical to the settings in the system); prices will be announced before charging begins.",
 		featuredTag: "★ Best Balance of Features and Quotas ★",
 		perMonth: " / month",
 		noPrice: "Not yet priced",
@@ -1070,8 +1120,8 @@ const en: CooContent = {
 		faqTitle: "Frequently Asked Questions (Q&A) Section",
 		faqs: [
 			{
-				q: "Is payment required to register at present?",
-				a: "No. Billing is not yet live, and every newly registered company currently receives the fully featured Pro plan. An announcement will be made before charging begins, and nothing will be deducted from your account without notice. Please use it with confidence.",
+				q: "Can I register myself at present?",
+				a: "No. Public self-registration is closed on the test site; companies and accounts are provisioned by this Company in the admin console. To try the product, please contact this Company first. Billing is not live; provisioned companies currently receive the fully featured Pro plan, and an announcement will be made before charging begins.",
 			},
 			{
 				q: "What happens when a quota is exceeded?",
@@ -1090,12 +1140,12 @@ const en: CooContent = {
 				a: "E-invoicing involves an ECPay merchant setup and number ranges allocated by the tax authority; it is not a simple feature toggle. By the time you genuinely need to issue invoices, business has started, and upgrading then is soon enough.",
 			},
 			{
-				q: "Which plan covers foreign-currency quotes and orders?",
-				a: "Multi-currency is not charged separately; it works on any plan that includes quotes or orders. Foreign-currency documents store the rate at the time of issue, so later rate moves don't change an issued document.",
+				q: "How are amounts priced and displayed?",
+				a: "The system prices in TWD; untaxed amounts, tax and on-screen figures are whole yuan. Multi-currency is not offered.",
 			},
 		],
-		ctaTitle: "Not Sure Which Plan to Choose? Start with the Free Plan",
-		ctaBody: "No decision is needed before billing goes live. Changing plans later will not affect your existing data. Please use it with confidence.",
+		ctaTitle: "Not Sure Which Plan to Choose? Contact This Company About a Trial",
+		ctaBody: "No decision is needed before billing goes live. Changing plans later will not affect your existing data. If you already have an account, you can sign in to the test site.",
 		ctaFeatures: "View Product Features First",
 	},
 };

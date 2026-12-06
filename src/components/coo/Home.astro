@@ -1,10 +1,8 @@
 ---
 // Company of One 產品首頁。文案在 src/i18n/coo.ts，樣式在 styles/coo.css。
 //
-// 產品頁的主角是產品本身（brand-spec §9-5）。開頭放的是站方提供的真實截圖，
-// 從 public/coo/dashboard.png 裁出營運總覽的卡片區（dashboard-overview.png）；其他畫面還沒有截圖，放標明的佔位，
-// 不用 HTML 拼出假介面、不放虛構的金額。佔位的標題沿用 coo.ts 裡原本示意畫面的名稱，
-// 截圖到了把 src、width、height 傳給 Shot 即可。
+// 產品頁的主角是產品本身（brand-spec §9-5）。開頭放真實截圖（分組側欄＋整數元總覽）；
+// 尚缺的畫面（客戶端報價確認、應收帳款帳齡、管理員調閱通知）維持標明的佔位。
 import CoO from "../../layouts/CoO.astro";
 import Shot from "./Shot.astro";
 import Phrase from "../Phrase.astro";
@@ -17,6 +15,7 @@ interface Props {
 
 const { locale } = Astro.props;
 const c = coo[locale].home;
+const contactHref = locale === "en" ? "/en/contact/" : "/contact/";
 ---
 
 <CoO locale={locale} page="home">
@@ -27,7 +26,7 @@ const c = coo[locale].home;
 				<div class="hero-body">
 					<p class="lead rise rise-2">{c.lead}</p>
 					<div class="actions rise rise-3">
-						<a class="btn btn-primary" href={APP_URL}>{c.ctaFree}</a>
+						<a class="btn btn-primary" href={contactHref}>{c.finalContact}</a>
 						<a class="btn" href={cooUrl(locale, "/features")}>{c.ctaFeatures}</a>
 					</div>
 				</div>
@@ -38,8 +37,8 @@ const c = coo[locale].home;
 				label={COO_NAME}
 				aria={c.heroShotAlt}
 				src="/coo/dashboard-overview.png"
-				width={1374}
-				height={470}
+				width={1120}
+				height={420}
 			/>
 		</div>
 	</section>
@@ -47,7 +46,17 @@ const c = coo[locale].home;
 	<section class="section">
 		<div class="wrap cols">
 			<h2>{c.whyTitle}</h2>
-			<p class="prose">{c.whyBody}</p>
+			<div class="stack">
+				<p class="prose">{c.whyBody}</p>
+				<Shot
+					locale={locale}
+					label={COO_NAME}
+					aria={c.workspaceShotAlt}
+					src="/coo/dashboard.png"
+					width={1440}
+					height={900}
+				/>
+			</div>
 		</div>
 	</section>
 
@@ -86,7 +95,14 @@ const c = coo[locale].home;
 				<ul class="ticks">
 					{c.tax.ticks.map((tick) => <li>{tick}</li>)}
 				</ul>
-				<Shot locale={locale} label={c.tax.mockTitle} aria={c.tax.mockAria} />
+				<Shot
+					locale={locale}
+					label={c.tax.mockTitle}
+					aria={c.tax.mockAria}
+					src="/coo/tax.png"
+					width={1440}
+					height={900}
+				/>
 			</div>
 		</div>
 	</section>
@@ -133,6 +149,22 @@ const c = coo[locale].home;
 						))
 					}
 				</dl>
+				<Shot
+					locale={locale}
+					label={locale === "en" ? "Products" : "商品項目管理"}
+					aria={c.productsShotAlt}
+					src="/coo/products.png"
+					width={1440}
+					height={900}
+				/>
+				<Shot
+					locale={locale}
+					label={locale === "en" ? "Purchase invoices" : "進項發票管理"}
+					aria={c.purchasesShotAlt}
+					src="/coo/purchases.png"
+					width={1440}
+					height={900}
+				/>
 				<p><a href={cooUrl(locale, "/features")}>{c.overviewLink}</a></p>
 			</div>
 		</div>
@@ -141,10 +173,20 @@ const c = coo[locale].home;
 	<section class="section" id="status">
 		<div class="wrap cols">
 			<h2>{c.status.title}</h2>
-			<div class="note">
-				<p><strong>{c.status.head}</strong></p>
-				<p>{c.status.bodyA}<strong>{c.status.bodyStrong}</strong>{c.status.bodyB}</p>
-				<p>{c.status.bodyC}</p>
+			<div class="stack">
+				<div class="note">
+					<p><strong>{c.status.head}</strong></p>
+					<p>{c.status.bodyA}<strong>{c.status.bodyStrong}</strong>{c.status.bodyB}</p>
+					<p>{c.status.bodyC}</p>
+				</div>
+				<Shot
+					locale={locale}
+					label={locale === "en" ? "Sign in" : "登入"}
+					aria={c.loginShotAlt}
+					src="/coo/login.png"
+					width={1440}
+					height={900}
+				/>
 			</div>
 		</div>
 	</section>
@@ -155,7 +197,8 @@ const c = coo[locale].home;
 			<div class="stack">
 				<p class="secondary">{c.finalBody}</p>
 				<div class="actions">
-					<a class="btn btn-primary" href={APP_URL}>{coo[locale].start}</a>
+					<a class="btn btn-primary" href={contactHref}>{c.finalContact}</a>
+					<a class="btn" href={APP_URL}>{coo[locale].start}</a>
 					<a class="btn" href={cooUrl(locale, "/pricing")}>{c.finalCompare}</a>
 				</div>
 			</div>

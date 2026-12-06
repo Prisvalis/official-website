@@ -1,6 +1,6 @@
 {
   "_note": "方案內容的單一事實來源是後端的 src/plans.py。這份檔案是給官網用的鏡像，由 tests/test_website_pricing.py 強制兩邊一致 —— 定價頁悄悄與實際額度脫節，是這種頁面最常見也最難發現的錯誤。",
-  "_pricing_status": "計費機制尚未上線。plans.py 的 default_plan_code() 目前讓所有新註冊拿到 pro，要開始收費時把 COMPANY_DEFAULT_PLAN 改成 free 即可。價格欄位 price_twd_monthly 為 null 代表尚未定價；填入數字後定價頁會自動顯示金額。",
+  "_pricing_status": "計費機制尚未上線。公開自助註冊已關閉；經管理後台開通的公司，default_plan_code() 目前仍給 pro，要開始收費時把 COMPANY_DEFAULT_PLAN 改成 free 即可。價格欄位 price_twd_monthly 為 null 代表尚未定價；填入數字後定價頁會自動顯示金額。",
   "billing_live": false,
   "featureLabels": {
     "parties": "交易對象（客戶與供應商）",
