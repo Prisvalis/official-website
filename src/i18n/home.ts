@@ -51,7 +51,7 @@ export const home: Record<Locale, HomeContent> = {
 
 		work: {
 			title: "作品",
-			lead: "Company of One 為本公司自行開發之一人公司營運管理平台，涵蓋報價、訂單、進銷存、電子發票及營業稅申報，並設有測試站，可自行註冊試用。",
+			lead: "Company of One 為本公司自行開發之一人公司營運管理平台，涵蓋報價、訂單、進銷存、電子發票及營業稅申報；金額以新台幣整數元計價。測試站帳號由本公司開通，無公開自助註冊。",
 			caption: "Company of One 主要技術決策一覽表",
 			columns: { area: "項目類別", approach: "實施做法", reason: "採用原因" },
 			rows: [
@@ -132,7 +132,7 @@ export const home: Record<Locale, HomeContent> = {
 
 		work: {
 			title: "Work",
-			lead: "Company of One is an operations management platform for one-person companies, developed in-house by this Company. It covers quotations, orders, inventory, e-invoicing and VAT filing, and a test site is available to register and try.",
+			lead: "Company of One is an operations management platform for one-person companies, developed in-house by this Company. It covers quotations, orders, inventory, e-invoicing and VAT filing, priced in whole TWD yuan. Test-site accounts are provisioned by this Company; there is no public self-registration.",
 			caption: "Table of Principal Technical Decisions in Company of One",
 			columns: { area: "Item Category", approach: "Method of Implementation", reason: "Reason for Adoption" },
 			rows: [
